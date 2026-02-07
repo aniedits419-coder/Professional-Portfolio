@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">My Portfolio</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a id="theme-toggle" href="#">Dark Mode</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-container">
+            <div class="hero-content">
+                <h1>Hi, I'm Kumail Riaz</h1>
+                <p>I build high-performance, responsive websites tailored to your business needs.</p>
+                <button class="cta-btn">Hire Me</button>
+            </div>
+            <div class="hero-image">
+                <img src="/images/Adobe Express - file.png" alt="Professional Frontend Developer">
+            </div>
+        </section>
+
+        <section id="about" class="about-container">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>I am a dedicated Frontend Developer specializing in clean, semantic code. My goal is to bridge the
+                    gap between design and functionality.</p>
+            </div>
+        </section>
+        <section id="services" class="services-container">
+            <div class="section-title">
+                <h2>Expertise & Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">📱</span>
+                    <h3>Responsive Design</h3>
+                    <p>Creating websites that look stunning on every screen size, from mobile to desktop.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🔍</span>
+                    <h3>Semantic SEO</h3>
+                    <p>Using modern HTML5 tags to ensure your site is search-engine friendly and accessible.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">⚡</span>
+                    <h3>JS Interactivity</h3>
+                    <p>Building smart features like dark mode and dynamic content to engage your users.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-header">
+                    <h2>Get In Touch</h2>
+                    <p>Have a project in mind? Let's build something great together.</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project"
+                                required></textarea>
+                        </div>
+
+                        <button id="btn" type="submit" class="cta-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+    <footer>
+        © 2026 Kumail Riaz | Built with Semantic HTML & Love
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
